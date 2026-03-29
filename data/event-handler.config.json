@@ -1,0 +1,6 @@
+{
+  "listeners": {"money": ["/event/money.js"]},
+  "interval": {
+    "money": 120000
+  }
+}

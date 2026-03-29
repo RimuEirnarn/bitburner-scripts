@@ -1,0 +1,7 @@
+{
+  "servers": 128,
+  "hacknet": 30,
+  "multipliers": {
+    "stock": 0.75
+  }
+}
